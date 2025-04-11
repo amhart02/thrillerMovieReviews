@@ -48,6 +48,9 @@ p {
 .rating {
     padding-top: 1em;
     width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .scroll-to-top {
     position: fixed;
@@ -55,15 +58,15 @@ p {
     right: 20px;
     background-color: rgb(247, 70, 100);
     color: white;
-    border: none;
+    padding: 10px 14px;
     border-radius: 50%;
-    width: 50px;
-    height: 50px;
-    font-size: 20px;
-    cursor: pointer;
-    display: none; 
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    transition: opacity 0.3s ease;
+    border: none;
+    font-size: 24px;
+    text-align: center;
+    text-decoration: none;
+    display: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    z-index: 1000;
 }
 
 @media screen and (max-width: 700px) {
