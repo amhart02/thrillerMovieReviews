@@ -1,0 +1,284 @@
+const movies = [
+    {
+        name: "10 Cloverfield Lane",
+        img: "https://upload.wikimedia.org/wikipedia/en/0/0e/10_Cloverfield_Lane.png",
+        description: "YESSSSSSSSSSS I really like this movie. It has just the right amount of everything and ugh it just is so good to watch.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "American Psycho",
+        img: "https://resizing.flixster.com/yYOBjRSNr4t1TSwSL8AU6cZ1xz4=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24116_p_v8_aa.jpg",
+        description: "No no no no no no no. Just no. There was so much filth and garbage all up in this movie. The plot was not worth sifting through that trash. Ah heck no.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Blink Twice",
+        img: "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Blink_Twice_poster.jpeg/250px-Blink_Twice_poster.jpeg",
+        description: "I enjoyed this movie overall. I didn't like the violence or sexual innuendos but the plot was good and made you think. I like how it was a new concept I'd never seen before!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Bird-Box",
+        img: "https://upload.wikimedia.org/wikipedia/en/thumb/b/bd/Bird_Box_%28film%29.png/220px-Bird_Box_%28film%29.png",
+        description: "This one was a cool new concept which I really liked. I wish it was less violent but overall a good movie and you guessed it, made me think!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Brightburn",
+        img: "https://m.media-amazon.com/images/M/MV5BZjM2YmQ1MzQtOWUzMC00N2I4LTk2NTktMDU3MjM3NDA0NmFhXkEyXkFqcGc@._V1_.jpg",
+        description: "I was very hopeful for this one but it sucked. It was extremely violent and I really didn't like the ending of the movie nor the actions of a lot of the characters.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Carry-On",
+        img: "https://www.rogerebert.com/wp-content/uploads/2024/12/MV5BZDQwMjUzYWItOWFlYS00ZmJmLWFhNWUtMjY1NzkxM2M5ODg1XkEyXkFqcGc@._V1_-jpg.webp",
+        description: "Yes yes yes. Me likey. Not only was the plot pretty decent, I also got to look at hot men the whole time and it wasn't too violent!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Circle",
+        img: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p12253314_p_v10_ab.jpg",
+        description: "I don't know why but this one gets me so good. It just is pure sociology/psychology and it is so cool to me that the entirety of the movie takes place in one location. I wasn't bored once during this movie.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Cube",
+        img: "https://m.media-amazon.com/images/M/MV5BMTQ4ODAyNTg1NF5BMl5BanBnXkFtZTYwOTY2OTI5._V1_.jpg",
+        description: "It was a very interesting concept and I liked how it made me think. However it is just extremely violent and I didn't like that.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Don't Worry Darling",
+        img: "https://upload.wikimedia.org/wikipedia/en/4/4c/Don%27t_Worry_Darling_Poster_2.jpg",
+        description: "This honestly was really good. It had a good plot and twist in it but it kind of dragged on and had some unnecessary scenes.I also didn't like the sexual scenes that I had to keep skipping.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Escape Room",
+        img: "https://m.media-amazon.com/images/I/91CVLmjQVJL.jpg",
+        description: "I liked this one. It wasn't too violent and didn't have too much language. And the plot was enough to get me thinking. I like it!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Fall",
+        img: "https://upload.wikimedia.org/wikipedia/en/thumb/2/2a/Fall_%282022_film%29.jpg/250px-Fall_%282022_film%29.jpg",
+        description: "Yessssssssssssssss. Yesssssssssssssss. Soooooo gooooooood! I loved it. The plot was so good and it still has me intrigued.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Fear",
+        img: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17926_p_v10_ak.jpg",
+        description: "No. Really dumb and I didn't like the main character. I didn't enjoy the plot and I didn't enjoy the violence or sex scenes.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Five Nights at Freddys",
+        img: "https://m.media-amazon.com/images/I/71LcVhJz3DL.jpg",
+        description: "I had no issues with this movie. It was a solid, suspenseful, entertaining movie! I would watch it again.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Fractured",
+        img: "https://m.media-amazon.com/images/M/MV5BMDViOTQwZDMtNjBiMS00YzU4LTllNGUtM2YwNjk4NGMwOTk3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        description: "YUUUUUPPP. MMMMHHHMMM. It gave me everything I was looking for. It had me questioning everything and the ending was great.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "The Fugitive",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4jPOzbzH36kzPaUG1FNfwnG-LHDwxH2HPmA&s",
+        description: "This one was good. I'll be so for real I don't remember it very well but I remember being intrigued and enjoying it without complaint.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "The Game",
+        img: "https://upload.wikimedia.org/wikipedia/en/2/22/The_Game_film_poster.jpg",
+        description: "Man, I'm so upset with this movie, it really had the potential to be amazing but the end just completely ruined it. I would love the movie if it had a completely different ending.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Get Out",
+        img: "https://www.uphe.com/sites/default/files/styles/scale__344w_/public/2025/03/GetOut_Poster.jpg?itok=47oWlhC_",
+        description: "I liked this one! It had a really good plot that was very original and it made me think. I didn't enjoy the violence towards the end but it felt justified so I was more okay with it I think.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "The Gift",
+        img: "https://upload.wikimedia.org/wikipedia/en/9/97/The_Gift_2015_Film_Poster1.png",
+        description: "Ehh it made me feel icky and I don't think I liked the decisions that ANY of the characters made. The only redeeming quality was the beauty of Jason Bateman.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Hypnotic",
+        img: "https://m.media-amazon.com/images/M/MV5BMGI4YzJmYmQtZWFjMC00ZDRhLWE3ZjgtM2E4YTJlNjkxMmM1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        description: "This one was pretty good. I don't know why but it wasn't super memorable but I don't have any problems with it. It was pretty average.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Leave the World Behind",
+        img: "https://dnm.nflximg.net/api/v6/2DuQlx0fM4wd1nzqm5BFBi6ILa8/AAAAQVq22SLv3P2Y08ugPkQZCVIrFGuzr8tuSZ3KmNmsMs26VcWgOcxn0a30LUcWGIBOO1dsXZ5dBirPp5uJcIPAO38KqoMYAnkcF3jv5op297DsDnYPTlldkVpXRoy5uyE2z2irr1lOQq7M0H24g_IVVWAD.jpg?r=50a",
+        description: "No no no. It was a waste of my time. Nothing happened the entire movie, it literally was just slow and eerie and boring.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name:"Ma",
+        img: "https://filmfestivaltoday.com/wp-content/images/MA-poster_02.jpg",
+        description: "Eh. I didn't like how violent it got in the end and the plot was mid but it was entertaining I guess. I don't think I would recommend this as a must watch though.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Memento",
+        img: "https://s3.amazonaws.com/nightjarprod/content/uploads/sites/249/2024/12/17151214/nWtySDlffTfwAa0rSfq61o33ZXV-scaled.jpg",
+        description: "It's been a hot sec but this one was super unique and a fun watch. It incorporated mystery and a new concept wrapped in one. I loved it!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Missing",
+        img: "https://musicart.xboxlive.com/7/321a6500-0000-0000-0000-000000000002/504/image.jpg",
+        description: "I really liked the plot and that the entire movie was like it was on a computer screen. Overall a really good movie and I enjoyed it!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Nerve",
+        img: "https://m.media-amazon.com/images/I/81qbeAH6sVL._AC_UF1000,1000_QL80_.jpg",
+        description: "I enjoyed this movie, not only did I get to watch a hottie the whole time, the plot was actually pretty good and made sense. I liked it!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Nightcrawler",
+        img: "https://play-lh.googleusercontent.com/oyiuUW9RcvflGhrLk8eZ6I-zDPALJ3N9T4jfi5kBVO_Zh_onwdihIo3S3tsNqY5fh8Zd",
+        description: "I just remember being bored and trying not to fall asleep. I thought Jake Gyllenhall did a great job of acting like a crazy person but overall I might need to watch it again because I just remember not loving it.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },     
+    {
+        name: "No Exit",
+        img: "https://gruesomemagazine.com/wp-content/uploads/sites/6/2022/03/No-Exit-Poster-2-1-e1645203912981.jpg",
+        description: "AHHHHH honestly so good. I got to stare at the beauty of Danny Ramirez the whole time and the plot was really good and suspenseful. Loved the twist in the movie!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Old",
+        img: "https://upload.wikimedia.org/wikipedia/en/9/99/Old_%28film%29_poster.jpg",
+        description: "I don't know why everyone dogs on this one, I enjoyed it from start to finish. I thought it was a very interesting concept and kept me entertained the whole time.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Parasite",
+        img: "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_.jpg",
+        description: "Idk why everyone is obsessed with this one. Maybe because it was made in a different country and everyone wants to feel cool? Idk it was mid and there were some scenes that scarred me.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "The Platform",
+        img: "https://m.media-amazon.com/images/M/MV5BYjUyZjNmYmMtNjA1My00ZWMyLTliZGQtODgzZjIxM2Y4NGI1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        description: "This was a really interesting concept to watch, I really did not like the violence though, as it dominated the entire film. I can't really remember the ending, which is weird.. Idk man, this was a watch once maybe even nonce kind of movie.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Run",
+        img: "https://upload.wikimedia.org/wikipedia/en/4/45/Run_poster.jpeg",
+        description: "I likey! It was the right amount of everything. Not too much violence or language. A good plot that also made you think! Bueno!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Shutter Island",
+        img: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p3531967_p_v13_an.jpg",
+        description: "Yassssssss. People rave about this movie and for good reason! It has a stellar plot and really makes you think. I didn't like the language and violence but it didn't detract from the point of the movie.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Signs",
+        img: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p30099_p_v8_ad.jpg",
+        description: "No, just no. The plot sucks and it isn't even interesting to watch. It is so boring and the ending is stupid too.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "The Sixth Sense",
+        img: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p23611_p_v8_ah.jpg",
+        description: "Yep, uh huh, that's right. This one is just amazing, very well done and I could watch it again and again.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Speak No Evil",
+        img: "https://www.peacocktv.com/dam/growth/assets/Campaign/P1/speak-no-evil/speak-no-evil-vertical.jpg?downsize=1200:*&output-format=webp&output-quality=70",
+        description: "Another unique concept! I enjoyed this, however I began to be frustrated by the characters actions because I felt like I would do something completely different in their shoes. It just didn't hit.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Split",
+        img: "https://www.uphe.com/sites/default/files/styles/focal_point_scale_and_crop__800x600_/public/2024-02/split_title_hero_mobile.webp?itok=azyIma_D",
+        description: "This was actually pretty good! I really liked the psychology behind it, even if it may not be completely accurate. The only thing I would say is the end was actually kind of scary and scarred me lowkey but I still enjoyed it.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name:"Trap",
+        img: "https://resizing.flixster.com/IIyeKaClpiCxL8Qe4ewJA1bg6uQ=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p26478047_v_h9_am.jpg",
+        description: "This movie sucked. It had potential to be really good, in fact, I really liked the first half of it but the second half got annoying and ridiculous. I no no wanna watch it again.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    }, 
+    {
+        name: "Unhinged",
+        img: "https://m.media-amazon.com/images/I/91f4akao9mL.jpg",
+        description: "Nah I didn't like it. The plot wasn't good enough for me and it became so predictable and just plain frustrating. I mean yeah it was kind of cool to see him outwit her the whole time but it was like too impossible to be believable.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Us",
+        img: "https://play-lh.googleusercontent.com/3a6ZV1MgQ4iLwpU0rWUO-KO0VVW0NdEj7V8xjNk-mraZ66SIXbO-Ca08uUm82KnCPyzQowGr5bHGsgJAuZ0=w240-h480-rw",
+        description: "Another fire movie. The plot is so good and it is just very fun to watch. Not too slow and not too fast. A great movie!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Watcher",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJuHO4qz5psfFlF_Pbxf7djIIQIVayJ16sYg&s",
+        description: "I didn't like her face and that was what I saw for most of the movie. Also, please just close your window at night, people, and keep to yourself. I didn't enjoy this one that much.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "The Woman in the Window",
+        img: "https://themoviespoiler.com/wp-content/uploads/2021/05/woman_in_the_window.jpg",
+        description: "Hmmmm I don't remember much because all I can remember is something really violent at the end teehee. So I think it was good but it overall was slow and just creepy.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+];
+
+export default movies;
