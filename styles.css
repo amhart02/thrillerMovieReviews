@@ -71,7 +71,7 @@ p {
         flex-direction: column;
         align-items: center;
     }
-    img {
+    .poster {
         width: 80%;
     }
     h3 {
