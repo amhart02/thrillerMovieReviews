@@ -14,6 +14,13 @@ const movies = [
         ratingAlt: "Big X"
     },
     {
+        name: "Black Swan",
+        img: "https://m.media-amazon.com/images/I/61z-zAxE0wL._AC_UF894,1000_QL80_.jpg",
+        description: "This one was poo poo. I really didn't like the plot and there was a lot of violence, language, and sexual content. If the ending and overall plot was good I could've MAYBE looked past the other stuff. But nah, just nah man.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
         name: "Blink Twice",
         img: "https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Blink_Twice_poster.jpeg/250px-Blink_Twice_poster.jpeg",
         description: "I enjoyed this movie overall. I didn't like the violence or sexual innuendos but the plot was good and made you think. I like how it was a new concept I'd never seen before!",
@@ -82,6 +89,14 @@ const movies = [
         description: "No. Really dumb and I didn't like the main character. I didn't enjoy the plot and I didn't enjoy the violence or sex scenes.",
         rating: "bigX.png",
         ratingAlt: "Big X"
+    },
+    // 
+    {
+        name: "Final Destination",
+        img: "https://m.media-amazon.com/images/M/MV5BMjE1MjlmOWYtYzdjMS00OTgwLThjMDctZWU4N2FkZjgyNTJiXkEyXkFqcGc@._V1_.jpg",
+        description: "I absolutely love this series. It truly is so engaging and makes me think. I never know what is coming next and I am always surprised! Love love love!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
     },
     {
         name: "Five Nights at Freddys",
@@ -206,6 +221,13 @@ const movies = [
         name: "Run",
         img: "https://upload.wikimedia.org/wikipedia/en/4/45/Run_poster.jpeg",
         description: "I likey! It was the right amount of everything. Not too much violence or language. A good plot that also made you think! Bueno!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
+        name: "Seven",
+        img: "https://prod5.agileticketing.net/images/user/loft_4255/se7en_tmdb-191nkfp0ehp3uivwqgpbfmi4lv9_thumb.jpg",
+        description: "I liked it but I didn't love it. I enjoyed the plot and the idea behind the movie. I just didn't really like the ending and I didn't feel like it had a proper conclusion.",
         rating: "checkMark.png",
         ratingAlt: "Check Mark"
     },
