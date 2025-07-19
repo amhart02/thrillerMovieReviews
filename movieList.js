@@ -272,7 +272,14 @@ const movies = [
         description: "This movie sucked. It had potential to be really good, in fact, I really liked the first half of it but the second half got annoying and ridiculous. I no no wanna watch it again.",
         rating: "bigX.png",
         ratingAlt: "Big X"
-    }, 
+    },
+    // {
+    //     name: "Unbreakable",
+    //     img: "https://m.media-amazon.com/images/S/pv-target-images/95f48c6cca01dfc95c51d0d6624c77c2c91cb92afdd01884c516a46a514dfcc6.jpg",
+    //     description: "I liked this one. It was a bit slow but it was overall a cool concept and I liked the surpise at the end!",
+    //     rating: "checkMark.png",
+    //     ratingAlt: "Check Mark"
+    // }, 
     {
         name: "Unhinged",
         img: "https://m.media-amazon.com/images/I/91f4akao9mL.jpg",
