@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alayna Hart | Thriller Movie Reviews</title> 
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon-16x16.png" type="image/x-icon">
+    <meta name="description" content="Welcome to Alayna Hart's thriller movie reviews. Honest, thoughtful reviews of the best and worst thriller films.">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="home.html" class="nav-logo">Alayna Hart</a>
+            <div class="nav-links">
+                <a href="home.html" class="nav-link active">Home</a>
+                <a href="index.html" class="nav-link">All Reviews</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Thriller Movie Reviews</h1>
+            <h2>Honest opinions on the films that keep you on the edge of your seat</h2>
+            <p class="hero-description">Welcome to my corner of the internet where I share my unfiltered thoughts on thriller movies. From psychological mind-benders to edge-of-your-seat suspense, I'll tell you which ones are worth your time and which ones you should skip.</p>
+            <a href="index.html" class="cta-button">Browse All Reviews</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <span class="stat-number" id="total-movies">0</span>
+                <span class="stat-label">Movies Reviewed</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" id="recommended-movies">0</span>
+                <span class="stat-label">Recommended</span>
+            </div>
+            <div class="stat">
+                <span class="stat-number" id="skip-movies">0</span>
+                <span class="stat-label">Skip These</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Reviews</h2>
+            <div class="featured-grid" id="featured-movies">
+                <!-- Featured movies will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About My Reviews</h2>
+                    <p>I'm passionate about thriller movies that make you think. My reviews focus on plot originality, character development, and overall entertainment value. I'm not a fan of excessive violence or unnecessary content that doesn't serve the story.</p>
+                    <p>Each movie gets either a ✓ (worth watching) or an ✗ (skip it) based on whether I'd recommend it to friends and family. I believe in honest, straightforward reviews that help you decide how to spend your movie night.</p>
+                    <div class="review-criteria">
+                        <h3>What I Look For:</h3>
+                        <ul>
+                            <li>Original, thought-provoking plots</li>
+                            <li>Strong character development</li>
+                            <li>Appropriate content levels</li>
+                            <li>Engaging storytelling</li>
+                            <li>Memorable endings</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="rating-examples">
+                        <div class="rating-example">
+                            <img src="checkMark.png" alt="Recommended" class="rating-icon">
+                            <span>Worth Watching</span>
+                        </div>
+                        <div class="rating-example">
+                            <img src="bigX.png" alt="Not Recommended" class="rating-icon">
+                            <span>Skip This One</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recent-section">
+        <div class="container">
+            <h2 class="section-title">Recent Favorites</h2>
+            <div class="recent-grid" id="recent-favorites">
+                <!-- Recent favorites will be populated by JavaScript -->
+            </div>
+            <div class="section-cta">
+                <a href="index.html" class="secondary-button">View All Reviews</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Alayna Hart | Thriller Movie Reviews</p>
+            <p class="footer-subtitle">Helping you find your next great thriller</p>
+        </div>
+    </footer>
+
+    <script src="home.js" type="module"></script>
+</body>
+</html>
