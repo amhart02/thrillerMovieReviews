@@ -7,6 +7,13 @@ const movies = [
         ratingAlt: "Check Mark"
     },
     {
+        name: "Alone",
+        img: "https://images.justwatch.com/poster/318509516/s718/alone-2018.jpg",
+        description: "I didn't really like this one. It was another one of those thrillers where the killer seems to get away with everything and it becomes more frustrating than fun to watch.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
         name: "American Psycho",
         img: "https://resizing.flixster.com/yYOBjRSNr4t1TSwSL8AU6cZ1xz4=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p24116_p_v8_aa.jpg",
         description: "No no no no no no no. Just no. There was so much filth and garbage all up in this movie. The plot was not worth sifting through that trash. Ah heck no.",
@@ -59,6 +66,13 @@ const movies = [
         name: "Cube",
         img: "https://m.media-amazon.com/images/M/MV5BMTQ4ODAyNTg1NF5BMl5BanBnXkFtZTYwOTY2OTI5._V1_.jpg",
         description: "It was a very interesting concept and I liked how it made me think. However it is just extremely violent and I didn't like that.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "Deja Vu",
+        img: "https://m.media-amazon.com/images/M/MV5BMTczMjBmNTMtNjRmMC00NWJjLWI3YTEtNTcyNGVhMWE0NGE3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        description: "I really liked the idea behind this and the 2000s cinematography. However, I felt that everything was diminished by the main characters motivations which I didn't understand.",
         rating: "bigX.png",
         ratingAlt: "Big X"
     },
@@ -139,6 +153,13 @@ const movies = [
         description: "Ehh it made me feel icky and I don't think I liked the decisions that ANY of the characters made. The only redeeming quality was the beauty of Jason Bateman.",
         rating: "bigX.png",
         ratingAlt: "Big X"
+    },
+    {
+        name: "Happy Death Day",
+        img: "https://www.movieposters.com/cdn/shop/products/f0e1c31c2376ca212fbef6c037ac6726_5b8025b9-1a78-43b6-9adc-b099f5afaffb_480x.progressive.jpg?v=1573651291",
+        description: "This is a really good one. It is suspenseful but also has humor and funny moments. I liked it a lot and have watched it several times!",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
     },
     {
         name: "Hypnotic",
