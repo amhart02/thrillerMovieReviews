@@ -10,7 +10,7 @@ function movieTemplate(movies) {
     return `<div class="movie">
         <img class="poster" src="${movies.img}" alt="${movies.name}">
         <section class="details">
-            <h3>${movies.name}</h3>
+            <h4>${movies.name}</h3>
             <p>${movies.description}</p>
             <img class="rating" src="${movies.rating}" alt="${movies.ratingAlt}">
         </section>
@@ -26,7 +26,7 @@ window.addEventListener('scroll', () => {
   const documentHeight = document.documentElement.scrollHeight;
 
   if (scrollPosition > 0 && scrollPosition + windowHeight < documentHeight - 1) {
-    scrollToTopBtn.style.display = 'block';
+    scrollToTopBtn.style.display = 'flex';
   } else {
     scrollToTopBtn.style.display = 'none';
   }

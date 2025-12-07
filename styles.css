@@ -34,7 +34,7 @@ hr {
     flex-direction: column;
     justify-content: center
 }
-h3 {
+h4 {
     font-size: 2em;
 }
 p {
@@ -47,22 +47,22 @@ p {
 }
 .rating {
     padding-top: 1em;
-    width: 10%;
+    width: 5%;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 .scroll-to-top {
+    align-items: center;
+    justify-content: center;
     position: fixed;
     bottom: 20px;
     right: 20px;
     background-color: rgb(247, 70, 100);
     color: white;
-    padding: 10px 14px;
+    padding: 14px 14px;
     border-radius: 50%;
     border: none;
-    font-size: 24px;
-    text-align: center;
     text-decoration: none;
     display: none;
     box-shadow: 0 4px 8px rgba(0,0,0,0.3);
