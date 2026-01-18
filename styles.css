@@ -4,10 +4,7 @@ body {
     font-family: "Manrope", sans-serif;
     line-height: 1.6;
 }
-h1, h3 {
-    font-family: "Manrope";
-    font-weight: 600;
-}
+
 h2, p{
     font-family: "Manrope";
     font-weight: 300;
@@ -34,7 +31,7 @@ hr {
     flex-direction: column;
     justify-content: center
 }
-h4 {
+h3 {
     font-size: 2em;
 }
 p {
@@ -76,9 +73,6 @@ p {
     }
     .poster {
         width: 80%;
-    }
-    h3 {
-        text-align: center;
     }
     .rating {
         width: 20%;

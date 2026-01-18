@@ -10,7 +10,7 @@ function movieTemplate(movies) {
     return `<div class="movie">
         <img class="poster" src="${movies.img}" alt="${movies.name}">
         <section class="details">
-            <h4>${movies.name}</h3>
+            <h3>${movies.name}</h3>
             <p>${movies.description}</p>
             <img class="rating" src="${movies.rating}" alt="${movies.ratingAlt}">
         </section>

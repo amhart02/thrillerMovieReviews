@@ -2,9 +2,16 @@ const movies = [
     {
         name: "10 Cloverfield Lane",
         img: "https://upload.wikimedia.org/wikipedia/en/0/0e/10_Cloverfield_Lane.png",
-        description: "YESSSSSSSSSSS I really like this movie. It has just the right amount of everything and keep me on the edge of my seat the whole time.",
+        description: "YESSSSSSSSSSS I really like this movie. It has just the right amount of everything and kept me on the edge of my seat the whole time.",
         rating: "checkMark.png",
         ratingAlt: "Check Mark"
+    },
+    {
+        name: "Afraid",
+        img: "https://m.media-amazon.com/images/M/MV5BYjk2YjRhMGUtOGVjOC00ZTA0LTlhYzUtY2Y5OWZhYzQ0NmJkXkEyXkFqcGc@._V1_.jpg",
+        description: "Hmmmmmmm. It's going to be a no from me. I didn't really like the plot or the ending, which is essentially the whole movie. Therefore, I did not like the movie.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
     },
     {
         name: "Alone",
@@ -91,6 +98,13 @@ const movies = [
         ratingAlt: "Check Mark"
     },
     {
+        name: "Drop",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwVBN4wBUFyPtUuQnUfq7UUNuKS7g2mG67Ag&s",
+        description: "I liked this one! It was kind of unrealistic, but not in a bad way so I didn't mind. I had a good time watching it.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
+    },
+    {
         name: "Escape Room",
         img: "https://m.media-amazon.com/images/I/91CVLmjQVJL.jpg",
         description: "I liked this one. It wasn't too violent and didn't have too much language. And the plot was enough to get me thinking. I like it!",
@@ -100,7 +114,7 @@ const movies = [
     {
         name: "Escape Room: Tournament of Champions",
         img: " https://upload.wikimedia.org/wikipedia/en/3/36/Escape_Room_Tournament_of_Champions_Movie_Poster.jpg",
-        description: "This was another good movie! I enjoyed it, it felt very similar to the first one. I liked the twists both towards the beginning and end that they were in another escape room!",
+        description: "This was another good movie! I enjoyed it, it felt very similar to the first one. I liked the twists both towards the beginning and end!",
         rating: "checkMark.png",
         ratingAlt: "Check Mark"
     },
@@ -163,7 +177,7 @@ const movies = [
     },
     {
         name: "Get Out",
-        img: "https://www.uphe.com/sites/default/files/styles/scale__344w_/public/2025/03/GetOut_Poster.jpg?itok=47oWlhC_",
+        img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwVUa0MLfQhecjzycEya--49wFAlsuqyxS7w&s",
         description: "I liked this one! It had a really good plot that was very original and it made me think. I didn't enjoy the violence towards the end but it felt justified so I was more okay with it I think.",
         rating: "checkMark.png",
         ratingAlt: "Check Mark"
@@ -197,6 +211,13 @@ const movies = [
         ratingAlt: "Check Mark"
     },
     {
+        name: "The Island",
+        img: "https://m.media-amazon.com/images/I/71ugYlYCs0L._AC_UF894,1000_QL80_.jpg",
+        description: "I didn't particularly enjoy this one, it was okay. It just felt too slow and wasn't engaging enough for me. Didn't have a wow factor.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
         name: "IT",
         img: "https://m.media-amazon.com/images/M/MV5BZGZmOTZjNzUtOTE4OS00OGM3LWJiNGEtZjk4Yzg2M2Q1YzYxXkEyXkFqcGc@._V1_.jpg",
         description: "I knew this movie was very popular so I wanted to watch and get a taste for it. Honestly, not my thing. It was just kinda violent and weird and eerie. Didn't make me feel good inside. So I don't think I will ever watch it again.",
@@ -206,7 +227,7 @@ const movies = [
     {
         name: "IT Chapter Two",
         img: "https://m.media-amazon.com/images/I/81czMTo9y1L._AC_UF1000,1000_QL80_.jpg",
-        description: "Well, since I watched the first one I just had to watch the second one so I could see how things were resolved. I can't quite tell if the second one was scarier but it was most definitely weirder. I'm glad things got resolved but the movie jsut made me feel icky like the first one.",
+        description: "Well, since I watched the first one I just had to watch the second one so I could see how things were resolved. I can't quite tell if the second one was scarier but it was most definitely weirder. I'm glad things got resolved but the movie just made me feel icky like the first one.",
         rating: "bigX.png",
         ratingAlt: "Big X"
     },
@@ -216,6 +237,20 @@ const movies = [
         description: "No no no. It was a waste of my time. Nothing happened the entire movie, it literally was just slow and eerie and boring.",
         rating: "bigX.png",
         ratingAlt: "Big X"
+    },
+    {
+        name: "Level 16",
+        img: "https://upload.wikimedia.org/wikipedia/en/7/73/Level_16_%282018_film_poster%29.jpg",
+        description: "I don't really remember much from this movie. It was just kind of weird honestly. I mean the reveal of what was going on was kind of cool I guess but that's it.",
+        rating: "bigX.png",
+        ratingAlt: "Big X"
+    },
+    {
+        name: "The Long Walk",
+        img: "https://m.media-amazon.com/images/M/MV5BNmE4YmIxNWQtMzJhMy00NDI5LWFmYjEtMGYyMmFhNzdjODVmXkEyXkFqcGc@._V1_.jpg",
+        description: "I actually really enjoyed this movie. I liked the concept and execution of it. The only downside was the gore and swearing, but that was it.",
+        rating: "checkMark.png",
+        ratingAlt: "Check Mark"
     },
     {
         name:"Ma",
@@ -325,14 +360,14 @@ const movies = [
     {
         name: "The Silence of the Lambs",
         img: "https://upload.wikimedia.org/wikipedia/en/8/86/The_Silence_of_the_Lambs_poster.jpg",
-        description: "I had high expectations for this movie but ended up disappointed. I was so frustrated because it was so implausible that he could possibly keep escaping from prison. Then it was just weird and there was nothing for me to like about it.",
+        description: "I had high expectations for this movie but ended up disappointed. I was so frustrated because some of the plot just seemed implausible. It was also just weird and there was nothing for me to like about it.",
         rating: "bigX.png",
         ratingAlt: "Big X"
     },
     {
         name: "Sinners",
         img: "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_.jpg",
-        description: "I was hyped for this one because I heard good things but I didn't really like it all that much. To start, I'm not a huge vampire person, and second, the first half was really slow. But the end scene with him absolutely obliterating the KKK was awesome!",
+        description: "I was hyped for this one because I heard good things but I didn't really like it all that much. To start, I'm not a huge vampire person, and second, the first half was really slow. But the end scene was awesome!",
         rating: "bigX.png",
         ratingAlt: "Big X"
     },
@@ -352,7 +387,7 @@ const movies = [
     },
     {
         name: "Split",
-        img: "https://www.uphe.com/sites/default/files/styles/focal_point_scale_and_crop__800x600_/public/2024-02/split_title_hero_mobile.webp?itok=azyIma_D",
+        img: "https://m.media-amazon.com/images/M/MV5BNTZjNmVjMzAtZjg2Mi00MWNmLTk5NTItOTExZDYwNTE2YmExXkEyXkFqcGc@._V1_.jpg",
         description: "This was actually pretty good! I really liked the psychology behind it, even if it may not be completely accurate. The only thing I would say is the end was actually kind of scary and scarred me lowkey but I still enjoyed it.",
         rating: "checkMark.png",
         ratingAlt: "Check Mark"
@@ -374,7 +409,7 @@ const movies = [
     {
         name: "Unhinged",
         img: "https://m.media-amazon.com/images/I/91f4akao9mL.jpg",
-        description: "Nah I didn't like it. The plot wasn't good enough for me and it became so predictable and just plain frustrating. I mean yeah it was kind of cool to see him outwit her the whole time but it was like too impossible to be believable.",
+        description: "Nah I didn't like it. The plot wasn't good enough for me and it became so predictable and just plain frustrating. It was like too impossible to be believable.",
         rating: "bigX.png",
         ratingAlt: "Big X"
     },
